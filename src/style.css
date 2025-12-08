@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-seance: #7d2299;
+  --color-honey-flower: #491a6a;
+  --color-energy-yellow: #f7d760;
+  --color-mirage: #1d1932;
+  --color-periwinkle-gray: #c0c9e5;
+  --color-tapestry: #b35e9f;
+  --color-shingle-fawn: #605029;
+  --color-port-gore: #2b2353;
+  --color-waikawa-gray: #5468a3;
+  --color-baby-blue: #82d6ff;
+  --color-mascot-pink: #5268ab;
+}
+
+body {
+  background-color: var(--color-mirage);
+  color: var(--color-periwinkle-gray);
+}
