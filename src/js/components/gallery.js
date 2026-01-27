@@ -7,6 +7,7 @@ export class Gallery {
   constructor() {
     this.currentIndex = 0;
     this.galleryItems = Array.from(document.querySelectorAll('.gallery-item'));
+    this.activeGallery = [];
     this.totalImages = this.galleryItems.length;
     
     // Modal elements
@@ -27,11 +28,17 @@ export class Gallery {
   init() {
     // Add click handlers to all gallery items
     this.galleryItems.forEach((item) => {
-      item.addEventListener('click', (e) => {
-        const index = parseInt(item.dataset.imageIndex);
-        this.openLightbox(index);
-      });
-    });
+      item.addEventListener('click', () => {
+        const galleryName = item.dataset.gallery;
+
+        this.activeGallery = this.galleryItems.filter(
+          el => el.dataset.gallery === galleryName
+      );
+
+      const index = this.activeGallery.indexOf(item);
+      this.openLightbox(index);
+  });
+});
 
     // Modal controls
     this.closeBtn.addEventListener('click', () => this.closeLightbox());
@@ -58,13 +65,14 @@ export class Gallery {
       }
     });
   }
-
   openLightbox(index) {
     this.currentIndex = index;
+    this.totalImages = this.activeGallery.length;
     this.modal.classList.remove('hidden');
-    document.body.style.overflow = 'hidden'; // Prevent background scrolling
+    document.body.style.overflow = 'hidden';
     this.updateDisplay();
-  }
+}
+
 
   closeLightbox() {
     this.modal.classList.add('hidden');
@@ -79,41 +87,28 @@ export class Gallery {
     }
     this.updateDisplay();
   }
-
   updateDisplay() {
-    // Update counter
-    this.counter.textContent = `${this.currentIndex + 1} / ${this.totalImages}`;
+  // Update counter
+  this.counter.textContent = `${this.currentIndex + 1} / ${this.totalImages}`;
 
-    // Get the current gallery item to determine its styling
-    const currentItem = this.galleryItems[this.currentIndex];
-    const itemClasses = currentItem.className;
+  // Get current gallery item + image
+  const currentItem = this.activeGallery[this.currentIndex];
+  const imgEl = currentItem.querySelector('img');
 
-    // Determine theme color based on item classes
-    let themeColor = 'baby-blue';
-    if (itemClasses.includes('energy-yellow')) {
-      themeColor = 'energy-yellow';
-    } else if (itemClasses.includes('mascot-pink')) {
-      themeColor = 'mascot-pink';
-    }
+  if (!imgEl) return;
 
-    // Create placeholder matching the gallery item style
-    this.imageContainer.innerHTML = `
-      <div class="w-full aspect-video flex items-center justify-center bg-gradient-to-br from-${themeColor}/20 to-mirage">
-        <div class="text-center">
-          <svg class="w-32 h-32 mx-auto text-${themeColor}/40" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
-          </svg>
-          <p class="text-${themeColor}/60 text-lg mt-4">Photo ${this.currentIndex + 1}</p>
-        </div>
-      </div>
-    `;
+  const src = imgEl.getAttribute('src');
+  const alt = imgEl.getAttribute('alt') || `Gallery image ${this.currentIndex + 1}`;
 
-    // Note: When real images are added, replace the above with:
-    // const img = document.createElement('img');
-    // img.src = '/path/to/images/' + imageFilename;
-    // img.alt = 'Gallery image ' + (this.currentIndex + 1);
-    // img.className = 'w-full h-auto max-h-[90vh] object-contain';
-    // this.imageContainer.innerHTML = '';
-    // this.imageContainer.appendChild(img);
-  }
+  // Create real image for lightbox
+  const img = document.createElement('img');
+  img.src = src;
+  img.alt = alt;
+  img.className = 'w-full h-auto max-h-[90vh] object-contain';
+
+  // Clear + inject
+  this.imageContainer.innerHTML = '';
+  this.imageContainer.appendChild(img);
+}
+
 }

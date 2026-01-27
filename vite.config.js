@@ -11,6 +11,7 @@ export default defineConfig({
         team: './team.html',
         events: './events.html',
         gallery: './gallery.html',
+        leadership: 'leadership.html',
       }
     }
   }

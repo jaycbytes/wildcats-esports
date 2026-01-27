@@ -1,180 +1,203 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>WLAC eSports Club - Home</title>
-    <link rel="stylesheet" href="/src/style.css" />
-  </head>
-  <body>
-    <!-- Navigation -->
-    <nav class="sticky top-0 z-50 bg-port-gore/95 backdrop-blur-sm border-b border-baby-blue/30">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex justify-between items-center h-16">
-          <!-- Logo/Club Name -->
-          <div class="flex-shrink-0">
-            <h1 class="text-2xl font-bold bg-gradient-to-r from-baby-blue to-energy-yellow bg-clip-text text-transparent">WLAC Esports</h1>
-          </div>
-
-          <!-- Desktop Navigation -->
-          <div class="hidden md:flex space-x-8">
-            <a href="./index.html" class="text-baby-blue border-b-2 border-baby-blue px-3 py-2">Home</a>
-            <a href="./team.html" class="text-periwinkle-gray hover:text-baby-blue transition-colors px-3 py-2">Team</a>
-            <a href="./events.html" class="text-periwinkle-gray hover:text-baby-blue transition-colors px-3 py-2">Events</a>
-            <a href="./gallery.html" class="text-periwinkle-gray hover:text-baby-blue transition-colors px-3 py-2">Gallery</a>
-            <a href="./join.html" class="text-periwinkle-gray hover:text-baby-blue transition-colors px-3 py-2">Join</a>
-          </div>
-
-          <!-- Mobile menu button -->
-          <div class="md:hidden">
-            <button id="mobile-menu-button" class="text-periwinkle-gray hover:text-baby-blue" aria-label="Toggle mobile menu">
-              <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-              </svg>
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <!-- Mobile menu -->
-      <div id="mobile-menu" class="hidden md:hidden bg-port-gore border-t border-baby-blue/30">
-        <div class="px-2 pt-2 pb-3 space-y-1">
-          <a href="./index.html" class="block px-3 py-2 text-baby-blue bg-mascot-pink/20 rounded">Home</a>
-          <a href="./team.html" class="block px-3 py-2 text-periwinkle-gray hover:text-baby-blue hover:bg-mascot-pink/10 rounded transition-colors">Team</a>
-          <a href="./events.html" class="block px-3 py-2 text-periwinkle-gray hover:text-baby-blue hover:bg-mascot-pink/10 rounded transition-colors">Events</a>
-          <a href="./gallery.html" class="block px-3 py-2 text-periwinkle-gray hover:text-baby-blue hover:bg-mascot-pink/10 rounded transition-colors">Gallery</a>
-          <a href="./join.html" class="block px-3 py-2 text-periwinkle-gray hover:text-baby-blue hover:bg-mascot-pink/10 rounded transition-colors">Join</a>
-        </div>
-      </div>
-    </nav>
-
-    <!-- Main Content -->
-    <main>
-      <!-- Hero Section -->
-      <section class="relative min-h-[600px] bg-gradient-to-br from-mirage via-port-gore to-mascot-pink overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-          <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <!-- Left side: Text content -->
-            <div class="space-y-6">
-              <h2 class="text-5xl md:text-6xl font-bold text-white leading-tight">
-                Welcome to <span class="bg-gradient-to-r from-baby-blue via-energy-yellow to-seance bg-clip-text text-transparent">WLAC eSports</span>
-              </h2>
-              <p class="text-xl text-periwinkle-gray">
-                Join the top esports club in all of West LA. Compete, connect and dominate in your favorite game.
-              </p>
-              <a href="./join.html" class="inline-block bg-gradient-to-r from-baby-blue to-mascot-pink hover:from-mascot-pink hover:to-baby-blue text-white font-bold py-4 px-8 rounded-lg transition-all transform hover:scale-105 shadow-lg shadow-baby-blue/30">
-                Join the Club
-              </a>
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>WLAC eSports Club - Home</title>
+      <link rel="stylesheet" href="/src/style.css" />
+   </head>
+   <body>
+      <!-- Navigation -->
+      <nav class="sticky top-0 z-50 bg-mirage/95 backdrop-blur-md border-b border-port-gore">
+         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+               <!-- Logo/Club Name -->
+               <div class="flex-shrink-0">
+                  <h1 class="text-2xl font-bold text-white tracking-tight">WLAC <span class="text-baby-blue">ESPORTS</span></h1>
+               </div>
+               <!-- Desktop Navigation -->
+               <div class="hidden md:flex space-x-8">
+                  <a href="./index.html" class="nav-active px-3 py-2 text-sm font-semibold uppercase tracking-wide">Home</a>
+                  <a href="./team.html" class="text-periwinkle-gray hover:text-baby-blue transition-colors px-3 py-2 text-sm font-semibold uppercase tracking-wide">Team</a>
+                  <a href="./events.html" class="text-periwinkle-gray hover:text-baby-blue transition-colors px-3 py-2 text-sm font-semibold uppercase tracking-wide">Events</a>
+                  <a href="./gallery.html" class="text-periwinkle-gray hover:text-baby-blue transition-colors px-3 py-2 text-sm font-semibold uppercase tracking-wide">Gallery</a>
+                  <a href="./leadership.html" class="text-periwinkle-gray hover:text-baby-blue transition-colors px-3 py-2 text-sm font-semibold uppercase tracking-wide">Leadership</a>
+                  <a href="https://forms.office.com/pages/responsepage.aspx?id=GiZxC19JqU6ZEdqES5QC79a3mhidURdGg1hq0qO-dZdUMDkzMFhSWTdYSUhNQUNBMTVVS0c2WE9aTCQlQCN0PWcu&origin=QRCode&route=shorturl" class="text-periwinkle-gray hover:text-baby-blue transition-colors px-3 py-2 text-sm font-semibold uppercase tracking-wide">Join</a>
+               </div>
+               <!-- Mobile menu button -->
+               <div class="md:hidden">
+                  <button id="mobile-menu-button" class="text-periwinkle-gray hover:text-baby-blue" aria-label="Toggle mobile menu">
+                     <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                     </svg>
+                  </button>
+               </div>
             </div>
-
-            <!-- Right side: Canvas placeholder -->
-            <div class="w-full h-[400px] bg-port-gore/30 rounded-lg border-2 border-baby-blue/60 shadow-lg shadow-baby-blue/20 flex items-center justify-center">
-  <img src="/images/logo.png" alt="WLAC Esports Club Logo"
-       class="max-w-[300px] object-contain drop-shadow-lg transition-transform duration-300 hover:scale-105" />
-</div>
+         </div>
+         <!-- Mobile menu -->
+         <div id="mobile-menu" class="hidden md:hidden bg-port-gore border-t border-mirage">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+               <a href="./index.html" class="block px-3 py-2 text-baby-blue bg-mirage rounded text-sm font-semibold uppercase tracking-wide">Home</a>
+               <a href="./team.html" class="block px-3 py-2 text-periwinkle-gray hover:text-baby-blue hover:bg-mirage rounded transition-colors text-sm font-semibold uppercase tracking-wide">Team</a>
+               <a href="./events.html" class="block px-3 py-2 text-periwinkle-gray hover:text-baby-blue hover:bg-mirage rounded transition-colors text-sm font-semibold uppercase tracking-wide">Events</a>
+               <a href="./gallery.html" class="block px-3 py-2 text-periwinkle-gray hover:text-baby-blue hover:bg-mirage rounded transition-colors text-sm font-semibold uppercase tracking-wide">Gallery</a>
+               <a href="./leadership.html" class="block px-3 py-2 text-periwinkle-gray hover:text-baby-blue hover:bg-mirage rounded transition-colors text-sm font-semibold uppercase tracking-wide">Leadership</a>
+               <a href="./join.html" class="block px-3 py-2 text-periwinkle-gray hover:text-baby-blue hover:bg-mirage rounded transition-colors text-sm font-semibold uppercase tracking-wide">Join</a>
             </div>
-          </div>
-        </div>
-
-        <!-- Decorative elements -->
-        <div class="absolute top-0 right-0 w-96 h-96 bg-baby-blue/20 rounded-full blur-3xl -z-10"></div>
-        <div class="absolute bottom-0 left-0 w-96 h-96 bg-mascot-pink/20 rounded-full blur-3xl -z-10"></div>
-        <div class="absolute top-1/2 left-1/2 w-96 h-96 bg-energy-yellow/10 rounded-full blur-3xl -z-10"></div>
-      </section>
-
-      <!-- Upcoming Event Preview -->
-      <section class="py-16 bg-mirage">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="flex justify-between items-center mb-8">
-            <h3 class="text-3xl font-bold bg-gradient-to-r from-baby-blue to-white bg-clip-text text-transparent">Next Event</h3>
-            <a href="./events.html" class="text-baby-blue hover:text-energy-yellow transition-colors">View All Events →</a>
-          </div>
-
-          <!-- Event Card -->
-          <div class="bg-port-gore rounded-lg p-6 border border-baby-blue/40 hover:border-baby-blue/80 transition-all shadow-lg shadow-baby-blue/10 hover:shadow-baby-blue/30">
-            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
-              <div class="space-y-2">
-                <h4 class="text-2xl font-bold text-white">Murder Mystery Game Night</h4>
-                <div class="flex flex-wrap gap-4 text-sm text-periwinkle-gray">
-                  <div class="flex items-center gap-2">
-                    <svg class="w-5 h-5 text-baby-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
-                    </svg>
-                    <span>Wednesday, November 19, 2024</span>
+         </div>
+      </nav>
+      <!-- Main Content -->
+      <main>
+         <!-- Hero Section with Video Background -->
+         <section class="relative min-h-[700px] overflow-hidden">
+            <!-- Video Background -->
+            <div class="video-background">
+               <video autoplay loop muted playsinline>
+                  <source src="WLAC-Esports-Video.mp4" type="video/mp4">
+               </video>
+            </div>
+            <!-- Dark Overlay -->
+            <div class="video-overlay"></div>
+            <!-- Content -->
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32">
+               <div class="max-w-3xl">
+                  <h2 class="text-6xl md:text-7xl font-black text-white leading-tight mb-6">
+                     COMMUNITY.<br/>
+                     <span class="text-baby-blue">COMPETE.</span><br/>
+                     CHILL.
+                  </h2>
+                  <p class="text-xl text-periwinkle-gray mb-8 leading-relaxed">
+                     Join West LA College's premier esports organization. Compete in tournaments, connect with fellow gamers, and represent WLAC in the biggest games.
+                  </p>
+                  <div class="flex flex-wrap gap-4">
+                     <a href="https://forms.office.com/pages/responsepage.aspx?id=GiZxC19JqU6ZEdqES5QC79a3mhidURdGg1hq0qO-dZdUMDkzMFhSWTdYSUhNQUNBMTVVS0c2WE9aTCQlQCN0PWcu&origin=QRCode&route=shorturl" class="btn-primary inline-block">
+                     Join the Club
+                     </a>
+                     <a href="./events.html" class="btn-secondary inline-block">
+                     View Events
+                     </a>
                   </div>
-                  <div class="flex items-center gap-2">
-                    <svg class="w-5 h-5 text-baby-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
-                    </svg>
-                    <span>WLAC Campus</span>
+               </div>
+            </div>
+         </section>
+         <!-- Recent Event Section -->
+         <section class="py-20 bg-port-gore">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+               <div class="flex justify-between items-center mb-12">
+                  <div>
+                     <h3 class="text-4xl font-bold text-white mb-2 accent-line">Recent Event</h3>
                   </div>
-                  <div class="bg-gradient-to-r from-baby-blue/20 to-mascot-pink/20 border border-baby-blue/40 px-3 py-1 rounded text-baby-blue font-semibold">
-                    Social Event
+                  <a href="./events.html" class="text-baby-blue hover:text-energy-yellow transition-colors font-semibold uppercase text-sm tracking-wide">
+                  All Events →
+                  </a>
+               </div>
+               <div class="grid grid-cols-1 md:grid-cols-3 bg-mirage rounded-xl overflow-hidden">
+                  <div class="relative h-64 md:h-full min-h-[300px] bg-gray-900/50">
+                     <img
+                        src="/images/events/algsYear5.JPG" 
+                        alt="ALGS Watch Party on Discord"
+                        class="absolute inset-0 w-full h-full object-cover"
+                        />
+                     <div class="absolute top-4 left-4 z-10">
+                        <span class="badge-past event-badge">Recent</span>
+                     </div>
                   </div>
-                </div>
-              </div>
-              <a href="./events.html" class="bg-gradient-to-r from-energy-yellow to-seance hover:from-seance hover:to-energy-yellow text-white font-semibold py-2 px-6 rounded transition-all shadow-lg whitespace-nowrap">
-                Learn More
-              </a>
+                  <div class="md:col-span-2 p-8 lg:p-12 flex flex-col justify-center">
+                     <h4 class="text-3xl font-bold text-white mb-4">ALGS Year 5 Watch Party</h4>
+                     <div class="flex flex-wrap gap-6 text-sm text-periwinkle-gray mb-6">
+                        <div class="flex items-center gap-2">
+                           <svg class="w-5 h-5 text-baby-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                           </svg>
+                           <span class="font-medium">January 17, 2026</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                           <svg class="w-5 h-5 text-baby-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                           </svg>
+                           <span class="font-medium">WLAC Campus</span>
+                        </div>
+                     </div>
+                     <p class="text-periwinkle-gray leading-relaxed mb-8">
+                        ALGS Year 5 Watch Party
+                     </p>
+                     <div>
+                        <a href="./events.html" class="btn-secondary inline-block">
+                        View All Events
+                        </a>
+                     </div>
+                  </div>
+               </div>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Quick Stats -->
-      <section class="py-16 bg-port-gore/50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <!-- Stat 1 -->
-            <div class="text-center p-6 bg-mirage rounded-lg border border-baby-blue/40 hover:border-baby-blue/80 transition-all shadow-lg shadow-baby-blue/10 hover:shadow-baby-blue/30">
-              <div class="text-5xl font-bold text-baby-blue mb-2">1</div>
-              <div class="text-xl text-periwinkle-gray">Active Team</div>
+         </section>
+      </main>
+      <!-- Footer -->
+      <footer class="bg-port-gore border-t border-mirage py-12">
+         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+               <!-- Social Links -->
+               <div class="flex gap-6">
+                  <a href="https://discord.gg/NMJ9TE9y" class="text-periwinkle-gray hover:text-baby-blue transition-colors" aria-label="Discord">
+                     <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M20.317 4.37a19.791 19.791 0 00-4.885-1.515.074.074 0 00-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 00-5.487 0 12.64 12.64 0 00-.617-1.25.077.077 0 00-.079-.037A19.736 19.736 0 003.677 4.37a.07.07 0 00-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 00.031.057 19.9 19.9 0 005.993 3.03.078.078 0 00.084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 00-.041-.106 13.107 13.107 0 01-1.872-.892.077.077 0 01-.008-.128 10.2 10.2 0 00.372-.292.074.074 0 01.077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 01.078.01c.12.098.246.198.373.292a.077.077 0 01-.006.127 12.299 12.299 0 01-1.873.892.077.077 0 00-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 00.084.028 19.839 19.839 0 006.002-3.03.077.077 0 00.032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 00-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+                     </svg>
+                  </a>
+                  <a href="https://www.instagram.com/wlac.esports/" class="text-periwinkle-gray hover:text-baby-blue transition-colors" aria-label="Instagram">
+                     <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                     </svg>
+                  </a>
+               </div>
+               <!-- CLUB SOCIALS -->
+               <div class="flex gap-6">
+                  <a href="https://discord.gg/NMJ9TE9y" class="text-periwinkle-gray hover:text-baby-blue transition-colors" aria-label="Discord">
+                     <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M20.317 4.37a19.791 19.791 0 00-4.885-1.515..."/>
+                     </svg>
+                  </a>
+                  <a href="https://www.instagram.com/wlac.esports/" class="text-periwinkle-gray hover:text-baby-blue transition-colors" aria-label="Instagram">
+                     <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2.163c3.204 0 3.584.012..."/>
+                     </svg>
+                  </a>
+               </div>
+               <!-- CONTACT + CREDIT -->
+               <div class="text-center md:text-right text-periwinkle-gray text-sm space-y-1">
+                  <p>
+                     Contact:
+                     <a href="mailto:contact@wlacesports.com" class="text-baby-blue hover:text-energy-yellow transition-colors">
+                     wlacesports@gmail.com
+                     </a>
+                  </p>
+                  <p>&copy; 2025 WLAC Esports Club. All rights reserved.</p>
+                  <!-- DEV CREDIT -->
+                  <p class="text-xs text-periwinkle-gray/70">
+                     Site designed & developed by
+                     <span class="text-white font-medium">Jay Castro</span>
+                     ·
+                     <a
+                        href="https://github.com/jaycbytes"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="hover:text-baby-blue transition-colors"
+                        >
+                     GitHub
+                     </a>
+                     ·
+                     <a
+                        href="https://www.instagram.com/jayh.castro/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="hover:text-baby-blue transition-colors"
+                        >
+                     Instagram
+                     </a>
+                  </p>
+               </div>
             </div>
-
-            <!-- Stat 2 -->
-            <div class="text-center p-6 bg-mirage rounded-lg border border-mascot-pink/40 hover:border-mascot-pink/80 transition-all shadow-lg shadow-mascot-pink/10 hover:shadow-mascot-pink/30">
-              <div class="text-5xl font-bold text-mascot-pink mb-2">20+</div>
-              <div class="text-xl text-periwinkle-gray">Members</div>
-            </div>
-
-            <!-- Stat 3 -->
-            <div class="text-center p-6 bg-mirage rounded-lg border border-energy-yellow/40 hover:border-energy-yellow/80 transition-all shadow-lg shadow-energy-yellow/10 hover:shadow-energy-yellow/30">
-              <div class="text-5xl font-bold text-energy-yellow mb-2">2</div>
-              <div class="text-xl text-periwinkle-gray">Tournaments Hosted</div>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="bg-port-gore border-t border-baby-blue/30 py-8">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col md:flex-row justify-between items-center gap-4">
-          <!-- Social Links -->
-          <div class="flex gap-6">
-            <a href="https://discord.com/invite/j2KanpNZH" class="text-periwinkle-gray hover:text-baby-blue transition-colors" aria-label="Discord">
-              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M20.317 4.37a19.791 19.791 0 00-4.885-1.515.074.074 0 00-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 00-5.487 0 12.64 12.64 0 00-.617-1.25.077.077 0 00-.079-.037A19.736 19.736 0 003.677 4.37a.07.07 0 00-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 00.031.057 19.9 19.9 0 005.993 3.03.078.078 0 00.084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 00-.041-.106 13.107 13.107 0 01-1.872-.892.077.077 0 01-.008-.128 10.2 10.2 0 00.372-.292.074.074 0 01.077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 01.078.01c.12.098.246.198.373.292a.077.077 0 01-.006.127 12.299 12.299 0 01-1.873.892.077.077 0 00-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 00.084.028 19.839 19.839 0 006.002-3.03.077.077 0 00.032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 00-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
-              </svg>
-            </a>
-            <a href="https://www.instagram.com/wlac.esports/" class="text-periwinkle-gray hover:text-mascot-pink transition-colors" aria-label="Instagram">
-              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-              </svg>
-            </a>
-          </div>
-
-          <!-- Contact & Copyright -->
-          <div class="text-center md:text-right text-periwinkle-gray text-sm">
-            <p>Contact: <a href="mailto:contact@wlacesports.com" class="text-baby-blue hover:text-energy-yellow transition-colors">contact@wlacesports.com</a></p>
-            <p class="mt-1">&copy; 2024 WLAC Esports Club. All rights reserved.</p>
-          </div>
-        </div>
-      </div>
-    </footer>
-
-    <script type="module" src="/src/main.js"></script>
-  </body>
+         </div>
+      </footer>
+      <script type="module" src="/src/main.js"></script>
+   </body>
 </html>

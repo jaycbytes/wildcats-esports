@@ -8,6 +8,7 @@ import { Navbar } from './js/components/navbar.js';
 import { Mascot } from './js/components/mascot.js';
 import { Gallery } from './js/components/gallery.js';
 
+
 /**
  * Initialize application on DOM content loaded
  */
